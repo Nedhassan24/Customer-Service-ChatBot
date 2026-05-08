@@ -1,0 +1,16 @@
+test.py
+.env
+*.env
+.env.local
+.env.*.local
+
+# added for clean commits
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.pid
+.venv/
+venv/
+node_modules/
+commit_dates.txt
